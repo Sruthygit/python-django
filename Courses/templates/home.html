@@ -1,0 +1,77 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Course Management Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      background-color: #000;  /* black background */
+      display: flex;
+      align-items: center;
+      justify-content: space-between; /* space between title and nav */
+      padding: 8px 20px;  /* smaller padding for smaller navbar */
+      height: 40px; /* smaller height */
+    }
+
+    .navbar .title {
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .navbar nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+      transition: background-color 0.3s, color 0.3s;
+      padding: 6px 10px;
+      border-radius: 3px;
+    }
+
+    .navbar nav a:hover {
+      background-color: #444;
+      color: #fff;
+    }
+
+    .container h1,p{
+        text-align: center;
+        margin-top: 50px;
+    }
+  </style>
+</head>
+<body bgcolor="gray">
+
+  <div class="navbar">
+    <div class="title">CourseMgmt</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="add-course.html">Add Course</a>
+      <a href="view-courses.html">View Courses</a>
+    </nav>
+  </div>
+
+  <div class="container mt-4">
+    {% block content %}
+    {% endblock %}
+  </div>
+</body>
+</html>
+
